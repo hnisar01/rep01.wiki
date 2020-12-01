@@ -90,8 +90,8 @@ Product Delivered : 108: Toyota Supra 08 stock level 0 amount = -4
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[bluejblackboxtesting.txt]()   
+ 
 
 ## Evaluation (10  Marks)
 Error message for duplicate product
