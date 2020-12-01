@@ -67,8 +67,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Product 203 not found | |
 | 10 | Print All Products | Print Chosen | 4 products listed |Method does not print products  |Correct the method |
 | 11 | Deliver Product | id = 101,<br/> amount = 8 | quantity = 8 |Product Delivered : 101: Nissan GTR 01 stock level 16 amount = 8  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 108,<br/>amount = -4 | Error Message |Attempt to restock Toyota Supra 08 with a non-positive amount; -4 Product Delivered : 108: Toyota Supra 08 stock level 0 amount = -4
-|Error message should show deliver amount cannot be negative |
+| 12 | Deliver Product<br/>(-ve amount) | id = 108,<br/>amount = -4 | Error Message |Attempt to restock Toyota Supra 08 with a non-positive amount; -4 Product Delivered : 108: Toyota Supra 08 stock level 0 amount = -4|Error message should show deliver amount cannot be negative |
 | 13 | Sell Product | id = 108,<br/> amount = 2 | quantity = 18 | 108: Toyota Supra 08 stock level: 20
 108: Toyota Supra 08 stock level: 18|Shows that Toyota supra stock level has decreased by 2 |   
 | 14 | Sell Product<br/>(> stock) | id = 108,<br/> amount = 10 | quantity = 0 | 108: Toyota Supra 08 stock level: 18
