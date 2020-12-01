@@ -61,10 +61,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
  | |
 | 05 | Add Product | id = 115,<br/> Name = "BMW M4" | Product added |Added new product 115:BMW M4 stock level: 0******
  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 115,<br/> name = "BMW M4" | Error Message |Added new product 115:BMW M4 stock level: 0******
- | Error message should be available to show duplicate is being added |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Added new product 116:stock level: 0******
- |Error message should be available to show blank name is being added |
+| 06 | Add Product<br/>(duplicate ID) | id = 115,<br/> name = "BMW M4" | Error Message |Added new product 115:BMW M4 stock level: 0******|Error message should be available to show duplicate is being added |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Added new product 116:stock level: 0******|Error message should be available to show blank name is being added |
 | 08 | Remove Product | id = 113| Product removed | Remove Product103 |Product has been removed from list but add better wording |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Product 203 not found | |
 | 10 | Print All Products | Print Chosen | 4 products listed |Method does not print products  |Correct the method |
