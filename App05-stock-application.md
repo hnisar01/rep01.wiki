@@ -94,4 +94,18 @@ Product Delivered : 108: Toyota Supra 08 stock level 0 amount = -4
 [Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+Error message for duplicate product
+In my App05 if the user adds a product with an ID that has already been used, the app allows the user to add that product into the stock list, however there should be an method that allows an error message to pop up that indicates to the user that this new product being added cannot be added onto the stock list as the ID is already used as the same product is already on the list.
+
+Error message for blank name
+When a user adds a product but does not apply a name with the ID it shows up on the list that the ID has been added but there is no name for the product this should not be allowed as without the name there is no product. There should be a method that allows an error message to indicate to the user that the product cannot be added because the product you are trying to add has no name with the ID.
+
+Product removed better wording
+In my App05 when the product is removed the method has worked correctly but in my opinion the wording could be better as it just says remove the product, it should clearly indicate to the user that product has been removed from the stock list.
+
+Error message for negative amount cannot be delivered
+In my when a negative amount is inputted there is no error message to say that the amount should be positive number and not a negative number,
+
+Correct the methods
+Some methods such as lowstock and search for a product have been correctly inputted as  code within the app but for some reason they do not work, so take some time to figure why the code does not execute.
+
