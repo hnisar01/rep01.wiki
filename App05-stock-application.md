@@ -65,7 +65,6 @@ Audi RS3 stock level: 0******
  | |
 | 05 | Add Product | id = 115,<br/> Name = "BMW M4" | Product added |Added new product 115:
 BMW M4 stock level: 0******
-
  | |
 | 06 | Add Product<br/>(duplicate ID) | id = 115,<br/> name = "BMW M4" | Error Message |Added new product 115:
 BMW M4 stock level: 0******
