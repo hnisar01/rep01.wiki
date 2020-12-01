@@ -39,11 +39,12 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 
 
+
 Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
 
 *The student must replace this UML diagram with their own class diagram!*
 
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
+![UML: Class Diagram](https://github.com/hnisar01/rep01/blob/master/images/app05classes2.jpg)   
 ## Testing
 
 ### Black Box Testing (10 marks)
