@@ -51,23 +51,43 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 01 | Add Product | id = 111,<br/> Name = "Renault Clio" | Product added | Added new product 111:
+renault clio stock level: 0******
+ | |
+| 02 | Add Product | id = 112,<br/> Name = "Vauxhall Astra" | Product added | Added new product 112:
+Vauxhall astra stock level: 0******
+ | |
+| 03 | Add Product | id = 113,<br/> Name = "Mercedes C63" | Product added | Added new product 113:
+Mercedes C63 stock level: 0******
+ | |
+| 04 | Add Product | id = 114,<br/> Name = "Audi RS3" | Product added |Added new product 114:
+Audi RS3 stock level: 0******
+ | |
+| 05 | Add Product | id = 115,<br/> Name = "BMW M4" | Product added |Added new product 115:
+BMW M4 stock level: 0******
+
+ | |
+| 06 | Add Product<br/>(duplicate ID) | id = 115,<br/> name = "BMW M4" | Error Message |Added new product 115:
+BMW M4 stock level: 0******
+ | Error message should be available to show duplicate is being added |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Added new product 116:
+stock level: 0******
+ |Error message should be available to show blank name is being added |
+| 08 | Remove Product | id = 113| Product removed |Remove Product103   |Product has been removed from list but add better wording |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Product 203 not found | |
+| 10 | Print All Products | Print Chosen | 4 products listed |Method does not print products  |Correct the method |
+| 11 | Deliver Product | id = 101,<br/> amount = 8 | quantity = 8 |Product Delivered : 101: Nissan GTR 01 stock level 16 amount = 8  | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 108,<br/>amount = -4 | Error Message |Attempt to restock Toyota Supra 08 with a non-positive amount; -4
+Product Delivered : 108: Toyota Supra 08 stock level 0 amount = -4
+|Error message should show deliver amount cannot be negative |
+| 13 | Sell Product | id = 108,<br/> amount = 2 | quantity = 18 | 108: Toyota Supra 08 stock level: 20
+108: Toyota Supra 08 stock level: 18|Shows that Toyota supra stock level has decreased by 2 |   
+| 14 | Sell Product<br/>(> stock) | id = 108,<br/> amount = 10 | quantity = 0 | 108: Toyota Supra 08 stock level: 18
+108: Toyota Supra 08 stock level: 0|Sold more than the stock amount and stock went down to 0 |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 109,<br/> quantity = -5 | Error Message |109: Ferrari 452 09 stock level: 20
+109: Ferrari 452 09 stock level: 20 |No error message has been shown but the product had not been sold either |   
+| 16 | Search Product | name = "Samsung" | 1 Product Listed | Nothing shows |Correct method for search for product with part of the name |
+| 17 | Low Stock | amount = 2 | 3 Products Listed | Nothing shows |Correct method for lowstock |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
