@@ -72,7 +72,7 @@ BMW M4 stock level: 0******
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Added new product 116:
 stock level: 0******
  |Error message should be available to show blank name is being added |
-| 08 | Remove Product | id = 113| Product removed |Remove Product103   |Product has been removed from list but add better wording |
+| 08 | Remove Product | id = 113| Product removed | Remove Product103 |Product has been removed from list but add better wording |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Product 203 not found | |
 | 10 | Print All Products | Print Chosen | 4 products listed |Method does not print products  |Correct the method |
 | 11 | Deliver Product | id = 101,<br/> amount = 8 | quantity = 8 |Product Delivered : 101: Nissan GTR 01 stock level 16 amount = 8  | |
