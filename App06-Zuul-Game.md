@@ -2,7 +2,9 @@
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
 *[Start by creating a GitHub repository by Using This IntelliJ IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 ## Description (10 Marks)
-*The student should replace this description with a full description of the completed game* 
+*GAME allows individuals to indulge in the crazy world of monsters, where one needs to either kill or be killed to survive.
+The player must travel through different areas of the game battling through foes and enemies to reach the end, while scavenging for hidden treasures
+spread amongst the grounds of the game. Beware once in the land of GAME the only way out is to win.
    
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
@@ -34,17 +36,17 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |
-| 02 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 03 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 04 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 05 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 06 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 07 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 08 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 09 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 10 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 11 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 01 | North from Origin  | "Go South" from origin | Enter Slit |  | |
+| 02 | East from Origin  | "Go South" from origin | Enter Slit |  | |    
+| 03 | South from Origin  | "Go South" from origin | Enter Slit |  | |    
+| 04 | West from Origin  | "Go South" from origin | Enter Slit |  | |    
+| 05 | Pickup Stick  | "Go South" from valley | Enter Slit |  | |    
+| 06 | Pickup Brick  | "Go South" from valley | Enter Slit |  | |    
+| 07 | Pickup Stone  | "Go South" from valley | Enter Slit |  | |    
+| 08 | Pickup Sword  | "Go South" from valley | Enter Slit |  | |    
+| 09 | Pickup   | "Go South" from valley | Enter Slit |  | |    
+| 10 | Pickup  | "Go South" from valley | Enter Slit |  | |    
+| 11 | Pickup  | "Go South" from valley | Enter Slit |  | |    
 | 12 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 13 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 14 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
@@ -70,4 +72,6 @@ These walkthroughs should include*
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+*A Multi-Player option could be added, so that individuals could enjoy and complete the games with friends.
+*A difficulty option could be chosen at the start of the game from easy, medium and hard.
+*A method to show a map so that if the player gets lost within the game they could use the map to identify where they need to go.
