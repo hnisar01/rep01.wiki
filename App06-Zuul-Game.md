@@ -73,5 +73,7 @@ These walkthroughs should include*
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
 *A Multi-Player option could be added, so that individuals could enjoy and complete the games with friends.
+
 *A difficulty option could be chosen at the start of the game from easy, medium and hard.
+
 *A method to show a map so that if the player gets lost within the game they could use the map to identify where they need to go.
