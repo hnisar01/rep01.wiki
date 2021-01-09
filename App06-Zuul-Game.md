@@ -36,26 +36,26 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | North from Origin  | "Go South" from origin | Enter Slit |  | |
-| 02 | East from Origin  | "Go South" from origin | Enter Slit |  | |    
+| 01 | North from Origin  | "Go North" from origin | Enter Slit |  | |
+| 02 | East from Origin  | "Go East" from origin | Enter Slit |  | |    
 | 03 | South from Origin  | "Go South" from origin | Enter Slit |  | |    
-| 04 | West from Origin  | "Go South" from origin | Enter Slit |  | |    
-| 05 | Pickup Stick  | "Go South" from valley | Enter Slit |  | |    
-| 06 | Pickup Brick  | "Go South" from valley | Enter Slit |  | |    
-| 07 | Pickup Stone  | "Go South" from valley | Enter Slit |  | |    
-| 08 | Pickup Sword  | "Go South" from valley | Enter Slit |  | |    
-| 09 | Pickup   | "Go South" from valley | Enter Slit |  | |    
-| 10 | Pickup  | "Go South" from valley | Enter Slit |  | |    
-| 11 | Pickup  | "Go South" from valley | Enter Slit |  | |    
-| 12 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 13 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 14 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 15 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 16 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 17 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 04 | West from Origin  | "Go West" from origin | Enter Slit |  | |    
+| 05 | Pickup Stick  | "Grab Stick" | Enter Slit |  | |    
+| 06 | Pickup Stone  | "Grab Stone" | Enter Slit |  | |    
+| 07 | Pickup Brick | "Grab Brick" | Enter Slit |  | |    
+| 08 | Pickup Spatula  | "Grab Spatula" | Enter Slit |  | |    
+| 09 | Pickup Health | "Grab Health" | Enter Slit |  | |    
+| 10 | Pickup Energy | "Grab Energy" | Enter Slit |  | |    
+| 11 | Pickup Bat | "Grab Bat" | Enter Slit |  | |    
+| 12 | Pickup Spear  | "Grab Spear" | Enter Slit |  | |    
+| 13 | Pickup Shield  | "Grab Shield" | Enter Slit |  | |    
+| 14 | Pickup Sword  | "Grab Sword" | Enter Slit |  | |    
+| 15 | Pickup Armor  | "Grab Armor | Enter Slit |  | |    
+| 16 | Pickup Trident  | "Grab Trident" from valley | Enter Slit |  | |    
+| 17 |   | "Go South" from valley | Enter Slit |  | |    
 | 18 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 19 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 20 | South from Valley  | "Go South" from valley | Enter Slit |  | |        
+| 19 | Losing the game  | "Go South" from valley | Enter Slit |  | |    
+| 20 | Winning the game  | "Go South" from valley | Enter Slit |  | |        
 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
