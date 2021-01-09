@@ -70,16 +70,22 @@ These walkthroughs should include*
    
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 ## Programming Issues (20 marks for 10 issues)
-* Issue with the tunnels when creating, a tunnel was made so the user could go to another room but was not allowed back in that room.
+*Issue with the tunnels when creating, a tunnel was made so the user could go to another room but was not allowed back in that room.
 
-* 
+*SQL lite will not engage because too much input and output requests
+
+*Duplicate values (variables) across the table of the database
+
+*
 ## Application Evaluation (10 Marks for 5 improvements)
 *A Multi-Player option could be added, so that individuals could enjoy and complete the games with friends.
 
-*A 
+*A neural network that learns of the user
 
-*A
+*A 3D version of the game 
 
 *GUI - maybe instead of having text when defeating an enemy have an image or a symbol to show what you have done.
 
 *Have an option for different language.
+
+*Use Game renderer with native libraries such as DirectX or OpenGL to stitch the GUI with the game backend code producing a game usable over all platforms.
