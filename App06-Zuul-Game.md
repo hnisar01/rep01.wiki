@@ -70,10 +70,16 @@ These walkthroughs should include*
    
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 ## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 3 issues and a total of 10 issues*
+* Issue with the tunnels when creating, a tunnel was made so the user could go to another room but was not allowed back in that room.
+
+* 
 ## Application Evaluation (10 Marks for 5 improvements)
 *A Multi-Player option could be added, so that individuals could enjoy and complete the games with friends.
 
-*A difficulty option could be chosen at the start of the game from easy, medium and hard.
+*A 
 
-*A method to show a map so that if the player gets lost within the game they could use the map to identify where they need to go.
+*A
+
+*GUI - maybe instead of having text when defeating an enemy have an image or a symbol to show what you have done.
+
+*Have an option for different language.
