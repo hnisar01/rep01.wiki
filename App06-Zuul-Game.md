@@ -36,22 +36,22 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | North from Origin  | "Go North" from origin | Enter Slit |  | |
-| 02 | East from Origin  | "Go East" from origin | Enter Slit |  | |    
-| 03 | South from Origin  | "Go South" from origin | Enter Slit |  | |    
-| 04 | West from Origin  | "Go West" from origin | Enter Slit |  | |    
-| 05 | Pickup Stick  | "Grab Stick" | Enter Slit |  | |    
-| 06 | Pickup Stone  | "Grab Stone" | Enter Slit |  | |    
-| 07 | Pickup Brick | "Grab Brick" | Enter Slit |  | |    
-| 08 | Pickup Spatula  | "Grab Spatula" | Enter Slit |  | |    
-| 09 | Pickup Health | "Grab Health" | Enter Slit |  | |    
-| 10 | Pickup Energy | "Grab Energy" | Enter Slit |  | |    
-| 11 | Pickup Bat | "Grab Bat" | Enter Slit |  | |    
-| 12 | Pickup Spear  | "Grab Spear" | Enter Slit |  | |    
-| 13 | Pickup Shield  | "Grab Shield" | Enter Slit |  | |    
-| 14 | Pickup Sword  | "Grab Sword" | Enter Slit |  | |    
-| 15 | Pickup Armor  | "Grab Armor | Enter Slit |  | |    
-| 16 | Pickup Trident  | "Grab Trident" from valley | Enter Slit |  | |    
+| 01 | North from Origin  | "Go North" from origin | The player will go North to another room. |  | |
+| 02 | East from Origin  | "Go East" from origin | The player will go East to another room. |  | |    
+| 03 | South from Origin  | "Go South" from origin | The player will go South to another room. |  | |    
+| 04 | West from Origin  | "Go West" from origin | The player will go West to another room. |  | |    
+| 05 | Pickup Stick  | "Grab Stick" | The Stick will be in the players inventory |  | |    
+| 06 | Pickup Stone  | "Grab Stone" | The Stone will be in the players inventory |  | |    
+| 07 | Pickup Brick | "Grab Brick" | The Brick will be in the players inventory |  | |    
+| 08 | Pickup Spatula  | "Grab Spatula" | The Spatula will be in the players inventory |  | |    
+| 09 | Pickup Health | "Grab Health" | Health will be updated |  | |    
+| 10 | Pickup Energy | "Grab Energy" | Energy will be updated |  | |    
+| 11 | Pickup Bat | "Grab Bat" | The Bat will be in the players inventory |  | |    
+| 12 | Pickup Spear  | "Grab Spear" | The Spear will be in the players inventory |  | |    
+| 13 | Pickup Shield  | "Grab Shield" | The Shield will be in the players inventory |  | |    
+| 14 | Pickup Sword  | "Grab Sword" | The Sword will be in the players inventory |  | |    
+| 15 | Pickup Armor  | "Grab Armor | Armor will be updated |  | |    
+| 16 | Pickup Trident  | "Grab Trident" from valley | The Trident will be in the players inventory |  | |    
 | 17 |   | "Go South" from valley | Enter Slit |  | |    
 | 18 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 19 | Losing the game  | "Go South" from valley | Enter Slit |  | |    
