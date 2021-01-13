@@ -29,7 +29,7 @@ The game prototype must include the following new features:-
 ![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
-The design must be an extension of this basic design.   
+IF CLASS DIAGRAM IS NOT CLEAR ENOUGH PLEASE OPEN IMAGE IN NEW TAB AND ZOOM TO SEE CLEARLY
 ![Basic Design](https://github.com/BNU-Comp-Mauro/App-06-Zuul-Game-BlueJ/blob/main/BlueJ-App06/App06%20class.jpg)
 *The student should include a more detailed Class Diagram *
 ## Black Box Testing (40 marks for 20 Black Box Tests)
