@@ -77,6 +77,10 @@ These walkthroughs should include*
 
 *Duplicate values (variables) across the table of the database
 
+*Data/code to move data was missing when trying to move a player so had to re-do the code 
+
+*Method for picking up items was not working so we added grab item method in the player class
+
 *
 ## Application Evaluation (10 Marks for 5 improvements)
 *A Multi-Player option could be added, so that individuals could enjoy and complete the games with friends.
