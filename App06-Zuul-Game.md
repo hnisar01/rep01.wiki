@@ -88,7 +88,6 @@ These walkthroughs should include*
 
 *Item generator generated items out of index so as the ID did not work it outputted errors
 
-*
 ## Application Evaluation (10 Marks for 5 improvements)
 *A Multi-Player option could be added, so that individuals could enjoy and complete the games with friends.
 
