@@ -88,6 +88,9 @@ These walkthroughs should include*
 
 *Item generator generated items out of index so as the ID did not work it outputted errors
 
+*Starting room for the game did not load, because it was looking for a variable but gave a string
+
+*The back tracking algorithm for the maze generator did not work because it back tracked double the amount it was meant so a incomplete maze was generated 
 ## Application Evaluation (10 Marks for 5 improvements)
 *A Multi-Player option could be added, so that individuals could enjoy and complete the games with friends.
 
