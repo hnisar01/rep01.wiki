@@ -91,6 +91,8 @@ These walkthroughs should include*
 *Starting room for the game did not load, because it was looking for a variable but gave a string
 
 *The back tracking algorithm for the maze generator did not work because it back tracked double the amount it was meant so a incomplete maze was generated 
+
+*ALL THESE ISSUES HAVE BEEN RESOLVED
 ## Application Evaluation (10 Marks for 5 improvements)
 *A Multi-Player option could be added, so that individuals could enjoy and complete the games with friends.
 
