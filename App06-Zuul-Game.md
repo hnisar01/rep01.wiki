@@ -81,6 +81,13 @@ These walkthroughs should include*
 
 *Method for picking up items was not working so we added grab item method in the player class
 
+*When we needed the player to go north as we typed "Go North", the player went south so we had to make sure the tunnels were connected to the right direction
+
+*The difficulty options we had added were not functioning for different types of ranked weapons so we had to implement another type of difficulty so we added harder the game, the more rooms are implemented into the game.
+
+
+*Item generator generated items out of index so as the ID did not work it outputted errors
+
 *
 ## Application Evaluation (10 Marks for 5 improvements)
 *A Multi-Player option could be added, so that individuals could enjoy and complete the games with friends.
